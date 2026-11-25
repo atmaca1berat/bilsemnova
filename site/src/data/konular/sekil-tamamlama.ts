@@ -9,7 +9,7 @@ const konu: Konu = {
   ad: 'Şekil Tamamlama',
   alan: 'Görsel Yetenek ve Algı',
   siniflar: '1-3. sınıf',
-  ozet: 'Şekil tamamlama soruları nasıl çözülür? Eksik parça, desen, simetri ve pasta dilimi için 5 kural, 7 çözümlü örnek ve 8 alıştırma; ücretsiz konu anlatımı.',
+  ozet: 'Şekil tamamlama soruları nasıl çözülür? Eksik parça, desen, simetri ve pasta dilimi için 5 kural, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Şekil tamamlama sorularında bir resmin ya da desenli bir şeklin bir parçası eksiktir. Çocuk, boşluğun çevresindeki çizgileri, desenleri ve renkleri takip ederek boşluğa tam oturan parçayı bulur. Bu anlatımda beş kuralı, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 12,

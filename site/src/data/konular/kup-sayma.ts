@@ -9,7 +9,7 @@ const konu: Konu = {
   ad: 'Küp',
   alan: 'Görsel Yetenek ve Algı',
   siniflar: '1-3. sınıf',
-  ozet: 'Küp soruları nasıl çözülür? Küp sayma, önden görünüş ve açınım için 5 kural, 7 çözümlü örnek ve 8 alıştırmayla ücretsiz BİLSEM hazırlık anlatımı.',
+  ozet: 'BİLSEM tarzı küp soruları nasıl çözülür? Küp sayma, önden görünüş ve açınım için 5 kural, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Küp sorularında çocuk, küplerden yapılmış bir yığındaki küpleri sayar, yığına önden bakınca ne göreceğini bulur ya da düz bir açınımın katlanınca hangi küpe dönüşeceğini zihninde canlandırır. Bu anlatımda soruların arkasındaki beş kuralı, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 13,

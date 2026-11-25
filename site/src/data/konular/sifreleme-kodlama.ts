@@ -9,7 +9,7 @@ const konu: Konu = {
   ad: 'Şifreleme ve Kodlama',
   alan: 'Mantık ve Muhakeme',
   siniflar: '1-3. sınıf',
-  ozet: 'Şifreleme ve kodlama soruları nasıl çözülür? 5 temel kural, 7 çözümlü örnek ve 8 alıştırmayla BİLSEM hazırlığı için ücretsiz konu anlatımı.',
+  ozet: 'BİLSEM tarzı şifreleme ve kodlama soruları nasıl çözülür? 5 temel kural, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Şifreleme ve kodlama sorularında her sembolün bir anlamı vardır: bir harf ya da bir sayı. Çocuktan, verilen tabloyu kullanarak bir kelimeyi sembollerle yazması, sembollerin değerini hesaplaması ya da gizli kuralı bulup uygulaması beklenir. Bu anlatımda beş temel kuralı, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 12,

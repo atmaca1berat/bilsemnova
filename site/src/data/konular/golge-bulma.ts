@@ -11,7 +11,7 @@ const konu: Konu = {
   ad: 'Gölge Bulma',
   alan: 'Görsel Yetenek ve Algı',
   siniflar: '1-3. sınıf',
-  ozet: 'Gölge bulma soruları nasıl çözülür? 6 temel kural, 7 çözümlü örnek ve 8 alıştırmayla BİLSEM hazırlığı için ücretsiz konu anlatımı.',
+  ozet: 'BİLSEM tarzı gölge bulma soruları nasıl çözülür? 6 temel kural, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Gölge bulma sorularında bir ya da birkaç nesnenin renkli resmi verilir; şıklarda aynı nesnelerin simsiyah gölgeleri yer alır. Çocuktan, resimle birebir aynı dış çizgiye sahip gölgeyi bulması beklenir. Bu anlatımda doğru gölgeyi bulmanın altı temel kuralını, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 12,

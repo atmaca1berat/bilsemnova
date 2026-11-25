@@ -9,7 +9,7 @@ const konu: Konu = {
   ad: 'Kısa Süreli Hafıza',
   alan: 'Dikkat ve Hafıza',
   siniflar: '1-3. sınıf',
-  ozet: 'Kısa süreli hafıza soruları nasıl çözülür? 5 hatırlama kuralı, 7 çözümlü örnek ve 8 alıştırmayla BİLSEM hazırlığı için ücretsiz konu anlatımı.',
+  ozet: 'BİLSEM tarzı kısa süreli hafıza soruları nasıl çözülür? 5 hatırlama kuralı, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Kısa süreli hafıza sorularında bir görsel birkaç saniye gösterilip kapanır; ardından o görselle ilgili bir soru gelir. Çocuğun gördüklerini kısa bir süre aklında tutup soruyu cevaplaması beklenir. Bu anlatımda görsele bakarken kullanılacak beş hatırlama kuralını, adım adım çözülmüş örnekleri ve evde oynanabilecek oyunları bulacaksınız.',
   okumaDakika: 12,

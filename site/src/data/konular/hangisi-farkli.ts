@@ -9,7 +9,7 @@ const konu: Konu = {
   ad: 'Hangisi Farklı',
   alan: 'Dikkat ve Hafıza',
   siniflar: '1-3. sınıf',
-  ozet: 'Hangisi farklı soruları nasıl çözülür? Ortak özelliği bulma yöntemi, 6 temel kural, 7 çözümlü örnek ve 8 alıştırmayla ücretsiz BİLSEM hazırlığı.',
+  ozet: 'BİLSEM tarzı hangisi farklı soruları nasıl çözülür? Ortak özelliği bulma yöntemi, 6 temel kural, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Hangisi farklı sorularında birkaç resim ya da resim grubu yan yana durur; biri hariç hepsi ortak bir kurala uyar. Çocuktan önce bu ortak kuralı bulması, sonra kurala uymayanı seçmesi beklenir. Bu anlatımda altı temel kuralı, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 11,

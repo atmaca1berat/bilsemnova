@@ -8,7 +8,7 @@ const konu: Konu = {
   ad: 'Örüntü',
   alan: 'Mantık ve Muhakeme',
   siniflar: '1-3. sınıf',
-  ozet: 'Örüntü soruları nasıl çözülür? Tekrar eden birim, artış-azalış, iç içe diziler ve dönme; 7 çözümlü örnek ve 8 alıştırmayla ücretsiz BİLSEM hazırlığı.',
+  ozet: 'BİLSEM tarzı örüntü soruları nasıl çözülür? Tekrar eden birim, artış-azalış, iç içe diziler ve dönme; 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Örüntü sorularında şekiller, sayılar ya da harfler bir kurala göre sıralanır; çocuktan kuralı bulup dizinin devamını ya da boşluğu tamamlaması beklenir. Bu anlatımda örüntülerin arkasındaki altı kuralı, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 11,

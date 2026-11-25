@@ -10,7 +10,7 @@ const konu: Konu = {
   ad: 'Labirent',
   alan: 'Görsel Yetenek ve Algı',
   siniflar: '1-3. sınıf',
-  ozet: 'Labirent soruları nasıl çözülür? 5 temel kural, 7 çözümlü örnek ve 8 alıştırmayla BİLSEM hazırlığı için ücretsiz konu anlatımı.',
+  ozet: 'BİLSEM tarzı labirent soruları nasıl çözülür? 5 temel kural, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Labirent sorularında üstte harflerle gösterilmiş üç giriş, altta ise bir hedef vardır. Çocuktan, duvarların arasından ilerleyerek hedefe ulaşan tek girişi bulması beklenir. Bu anlatımda labirenti hızlı ve hatasız çözmenin beş temel kuralını, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 11,

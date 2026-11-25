@@ -9,7 +9,7 @@ const konu: Konu = {
   ad: 'Dikkat Soruları',
   alan: 'Dikkat ve Hafıza',
   siniflar: '1-3. sınıf',
-  ozet: 'Dikkat soruları nasıl çözülür? Sistemli tarama, doğru sayma ve karşılaştırma için 6 kural, 7 çözümlü örnek ve 8 alıştırmayla ücretsiz BİLSEM hazırlığı.',
+  ozet: 'BİLSEM tarzı dikkat soruları nasıl çözülür? Sistemli tarama, doğru sayma ve karşılaştırma için 6 kural, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Dikkat sorularında çocuk kalabalık bir resmi tarar: istenen nesneleri sayar, en çok ya da en az olanı bulur, iki kez görüneni ya da sırayı bozanı yakalar. Bazı sorularda resim yalnız birkaç saniye görünür. Bu anlatımda soruların arkasındaki altı kuralı, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 12,

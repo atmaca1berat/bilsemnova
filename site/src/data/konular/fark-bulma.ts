@@ -8,7 +8,7 @@ const konu: Konu = {
   ad: 'Fark Bulma',
   alan: 'Dikkat ve Hafıza',
   siniflar: '1-3. sınıf',
-  ozet: 'Fark bulma soruları nasıl çözülür? 4 temel kural, 7 çözümlü örnek ve 8 alıştırmayla BİLSEM hazırlığı için ücretsiz konu anlatımı.',
+  ozet: 'BİLSEM tarzı fark bulma soruları nasıl çözülür? 4 temel kural, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Fark bulma sorularında aynı sahnenin birbirine çok benzeyen iki resmi üst üste verilir ve iki resim arasında kaç fark olduğu sorulur. Çocuğun iki resmi parça parça karşılaştırıp farkları eksiksiz sayması beklenir. Bu anlatımda farkları kaçırmadan saymanın dört kuralını, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 11,

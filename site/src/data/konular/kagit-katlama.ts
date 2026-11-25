@@ -8,7 +8,7 @@ const konu: Konu = {
   ad: 'Kâğıt Katlama',
   alan: 'Görsel Yetenek ve Algı',
   siniflar: '1-3. sınıf',
-  ozet: 'Kâğıt katlama soruları nasıl çözülür? 5 temel kural, 7 çözümlü örnek ve 8 alıştırmayla BİLSEM hazırlığı için ücretsiz konu anlatımı.',
+  ozet: 'BİLSEM tarzı kâğıt katlama soruları nasıl çözülür? 5 temel kural, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Kâğıt katlama sorularında kâğıt bir ya da iki kez katlanır, sonra delinir ya da bir parçası kesilir. Çocuktan, kâğıt açıldığında nasıl görüneceğini zihninde canlandırması beklenir. Bu anlatımda soruların arkasındaki beş kuralı, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 12,

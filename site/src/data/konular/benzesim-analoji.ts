@@ -9,7 +9,7 @@ const konu: Konu = {
   ad: 'Benzeşim (Analoji)',
   alan: 'Mantık ve Muhakeme',
   siniflar: '1-3. sınıf',
-  ozet: 'Benzeşim (analoji) soruları nasıl çözülür? İlişkiyi cümleyle söyleme yöntemi, 5 kural, 7 çözümlü örnek ve 8 alıştırmayla ücretsiz konu anlatımı.',
+  ozet: 'Benzeşim (analoji) soruları nasıl çözülür? İlişkiyi cümleyle söyleme yöntemi, 5 kural, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Benzeşim sorularında iki resim arasındaki bağ bulunur ve aynı bağ başka bir resme uygulanır: “Kuş yuvada yaşar; arı nerede yaşar?” gibi. Bu anlatımda bağı bir cümleyle söyleyip alt satıra taşımayı, sık görülen ilişki türlerini, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 11,

@@ -8,7 +8,7 @@ const konu: Konu = {
   ad: 'Matris',
   alan: 'Mantık ve Muhakeme',
   siniflar: '1-3. sınıf',
-  ozet: 'Matris soruları nasıl çözülür? 6 temel kural, 7 çözümlü örnek ve 8 alıştırmayla BİLSEM hazırlığı için ücretsiz matris konu anlatımı.',
+  ozet: 'BİLSEM tarzı matris soruları nasıl çözülür? 6 temel kural, 7 çözümlü örnek ve 8 alıştırmayla matris konu anlatımı.',
   giris:
     'Matris sorularında şekiller bir tabloya, çoğunlukla 3×3\'lük bir ızgaraya dizilir ve hücrelerden biri soru işaretiyle boş bırakılır. Çocuktan satırlarda ve sütunlarda saklı kuralı bulup eksik hücreyi tamamlaması beklenir. Bu anlatımda matrislerin arkasındaki altı kuralı, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 12,

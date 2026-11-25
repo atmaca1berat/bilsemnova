@@ -6,15 +6,15 @@ import { konuBul } from '../../data/konular';
 const hazirSayisi = ALANLAR.flatMap((a) => a.kategoriler).filter((k) => k.hazir).length;
 ---
 <Temel
-  baslik="BİLSEM Konu Anlatımları: Ücretsiz Slayt ve PDF | BilsemNova"
-  aciklama="BİLSEM'e hazırlık için ücretsiz konu anlatımları: kurallar, adım adım çözülmüş örnekler ve alıştırmalar. Web'de okuyun, slayt olarak açın ya da PDF indirin."
+  baslik="BİLSEM Konu Anlatımları: Slayt ve PDF | BilsemNova"
+  aciklama="BİLSEM tarzı görsel soru türleri için konu anlatımları: kurallar, adım adım çözülmüş örnekler ve alıştırmalar. Web'de okuyun, slayt olarak açın ya da PDF indirin."
 >
   <section class="kap bas">
     <nav class="kirinti" aria-label="Konum"><a href="/">Ana sayfa</a> <span aria-hidden="true">›</span> <span>Konu Anlatımları</span></nav>
-    <span class="cip yesil">ÜCRETSİZ · SLAYT · PDF</span>
+    <span class="cip yesil">WEB · SLAYT · PDF</span>
     <h1>BİLSEM <span class="parlak">konu anlatımları</span></h1>
     <p>
-      Uygulamadaki her soru türü için kurallar, adım adım çözülmüş örnekler ve alıştırmalar. Hepsi ücretsiz ve herkese açık:
+      Uygulamadaki her soru türü için kurallar, adım adım çözülmüş örnekler ve alıştırmalar. Hepsi herkese açık:
       web'de okuyabilir, derste slayt olarak açabilir ya da PDF olarak indirebilirsiniz.
     </p>
     <p class="durum">{hazirSayisi} konu yayında, diğerleri sırayla ekleniyor.</p>

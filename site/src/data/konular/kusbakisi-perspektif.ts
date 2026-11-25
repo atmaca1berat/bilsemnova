@@ -9,7 +9,7 @@ const konu: Konu = {
   ad: 'Kuş Bakışı',
   alan: 'Görsel Yetenek ve Algı',
   siniflar: '1-3. sınıf',
-  ozet: 'Kuş bakışı soruları nasıl çözülür? Üstten, önden ve karşıdan bakış için 5 kural, 7 çözümlü örnek ve 8 alıştırmayla ücretsiz BİLSEM hazırlık anlatımı.',
+  ozet: 'BİLSEM tarzı kuş bakışı soruları nasıl çözülür? Üstten, önden ve karşıdan bakış için 5 kural, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Kuş bakışı sorularında çocuk, bir cisme ya da cisim grubuna üstten, önden ya da karşı taraftan bakınca ne göreceğini zihninde canlandırır. Bu anlatımda soruların arkasındaki beş kuralı, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 12,

@@ -9,7 +9,7 @@ const konu: Konu = {
   ad: 'Yansıma ve Simetri',
   alan: 'Görsel Yetenek ve Algı',
   siniflar: '1-3. sınıf',
-  ozet: 'Yansıma ve simetri soruları nasıl çözülür? Ayna kuralları, 7 çözümlü örnek ve 8 alıştırmayla BİLSEM hazırlığı için ücretsiz konu anlatımı.',
+  ozet: 'BİLSEM tarzı yansıma ve simetri soruları nasıl çözülür? Ayna kuralları, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Yansıma sorularında bir nesnenin, bir desenin ya da yan yana dizilmiş nesnelerin aynadaki görüntüsü sorulur. Çocuk, aynanın nerede durduğuna bakarak hangi yönün değişeceğini bulur ve ayna görüntüsünü döndürülmüş resimlerden ayırır. Bu anlatımda altı kuralı, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 12,

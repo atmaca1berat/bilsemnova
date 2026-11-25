@@ -9,7 +9,7 @@ const konu: Konu = {
   ad: 'Mantık Terazisi',
   alan: 'Mantık ve Muhakeme',
   siniflar: '1-3. sınıf',
-  ozet: 'Mantık terazisi soruları nasıl çözülür? 5 temel kural, 7 çözümlü örnek ve 8 alıştırmayla BİLSEM hazırlığı için ücretsiz konu anlatımı.',
+  ozet: 'BİLSEM tarzı mantık terazisi soruları nasıl çözülür? 5 temel kural, 7 çözümlü örnek ve 8 alıştırmayla konu anlatımı.',
   giris:
     'Mantık terazisi sorularında kefelere şekiller ya da sayılar konur. Çocuktan, terazilerin dengesine bakarak bir şeklin değerini, dengeyi sağlayacak eksik miktarı ya da şekillerin ağırlık sırasını bulması beklenir. Bu anlatımda soruların arkasındaki beş kuralı, adım adım çözülmüş örnekleri ve alıştırmaları bulacaksınız.',
   okumaDakika: 12,
