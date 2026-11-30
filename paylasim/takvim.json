@@ -2495,6 +2495,33 @@
   ]
  },
  {
+  "id": "kampanya-2026-11-30-sezon",
+  "zaman": "2026-11-30T12:00:00+03:00",
+  "metin": "🆕 Yeni: 3 Aylık Sezon Paketi · sınırlı süre\n\nBİLSEM tablet taraması 21 Aralık'ta başlıyor. Sınırlı bir süre için yeni bir paket çıkardık: 3 ay boyunca BilsemNova'da her şey açık.\n\n✅ Bütün deneme sınavları (her seviyede 15 deneme sınavı)\n✅ Sınırsız test ve oyun\n✅ 2. aşama provası ve konu anlatımları\n\n3 ay · 3.000 TL (aylık 1.000 TL'ye denk gelir).\n\nÜcretsiz başlayın: ilk 3 deneme sınavı ücretsiz. Bağlantı profilde 👆\n\nAbonelik 3 ayda bir yenilenir; App Store ya da Google Play hesabınızdan istediğiniz zaman iptal edebilirsiniz.\n\n#bilsem #bilsemsınavı #bilsemnova",
+  "platformlar": [
+   "instagram",
+   "facebook"
+  ],
+  "tur": "reels",
+  "medya": [
+   "paylasim/medya/kampanya-2026-11-30/reels.mp4"
+  ],
+  "kapak": "paylasim/medya/kampanya-2026-11-30/reels_kapak.jpg"
+ },
+ {
+  "id": "kampanya-2026-11-30-hikaye",
+  "zaman": "2026-11-30T12:00:00+03:00",
+  "tur": "hikaye",
+  "medya": [
+   "paylasim/medya/kampanya-2026-11-30/hikaye.jpg"
+  ],
+  "metin": "",
+  "platformlar": [
+   "instagram",
+   "facebook"
+  ]
+ },
+ {
   "id": "2026-11-30-hikaye-1",
   "zaman": "2026-11-30T19:00:00+03:00",
   "tur": "hikaye",
