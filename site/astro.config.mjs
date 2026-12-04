@@ -6,6 +6,7 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://bilsemnova.com',
   trailingSlash: 'always',
-  // Ders notu sayfaları PDF'e dönüşmek için var; arama motorlarına kapalı (noindex), haritada da yok.
-  integrations: [sitemap({ filter: (sayfa) => !sayfa.includes('/ders-notu/') })],
+  // Ders notu sayfaları PDF'e dönüşmek için var; künye sahibin adını ve adresini taşır.
+  // İkisi de arama motorlarına kapalı (noindex), haritada da yok.
+  integrations: [sitemap({ filter: (sayfa) => !sayfa.includes('/ders-notu/') && !sayfa.endsWith('/kunye/') })],
 });

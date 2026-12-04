@@ -1,0 +1,67 @@
+---
+// İletişim ve künye: 5651 sayılı Kanun m.3 ve Yönetmelik m.5'in istediği tanıtıcı bilgiler.
+// Her sayfanın alt bilgisinden (ana sayfa dahil) ve hesap.bilsemnova.com'dan bağlantı verilir.
+// Ad ve adres herkese açık olsa da arama motorlarına kapalı (noindex) ve site haritasında yok.
+import Temel from '../layouts/Temel.astro';
+import { KUNYE } from '../data/kunye';
+import { SITE } from '../data/site';
+
+const yerTutucu = (deger: string) => deger.trim() === '' || /^\[.*\]$/.test(deger.trim());
+if (import.meta.env.PROD && [KUNYE.ad, KUNYE.adres, KUNYE.eposta].some(yerTutucu)) {
+  throw new Error('Künye doldurulmadı (site/src/data/kunye.ts). Önce site/araclar/kunye_doldur.py çalıştırılmalı.');
+}
+const telefonAdresi = KUNYE.telefon.replace(/[^\d+]/g, '');
+---
+<Temel
+  baslik="İletişim ve künye | BilsemNova"
+  aciklama="BilsemNova'nın içerik sağlayıcı, iletişim ve yer sağlayıcı bilgileri."
+  dizinleme={false}
+>
+  <section class="kap kunye">
+    <nav class="kirinti" aria-label="Konum"><a href="/">Ana sayfa</a> <span aria-hidden="true">›</span> <span>İletişim ve künye</span></nav>
+    <h1>İletişim ve künye</h1>
+    <p class="giris">
+      BilsemNova uygulaması, bu site ve hesap.bilsemnova.com için 5651 sayılı Kanun kapsamındaki tanıtıcı bilgiler.
+    </p>
+
+    <h2>İçerik sağlayıcı</h2>
+    <dl>
+      <div><dt>Ad / unvan</dt><dd>{KUNYE.ad}</dd></div>
+      <div><dt>Adres</dt><dd>{KUNYE.adres}</dd></div>
+      <div><dt>E-posta</dt><dd><a href={`mailto:${KUNYE.eposta}`}>{KUNYE.eposta}</a></dd></div>
+      {KUNYE.telefon && <div><dt>Telefon</dt><dd><a href={`tel:${telefonAdresi}`}>{KUNYE.telefon}</a></dd></div>}
+    </dl>
+
+    <h2>Yer sağlayıcılar</h2>
+    <dl>
+      <div>
+        <dt>bilsemnova.com</dt>
+        <dd>GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, ABD</dd>
+      </div>
+      <div>
+        <dt>hesap.bilsemnova.com</dt>
+        <dd>Çizgi Telekomünikasyon A.Ş. (natro.com), Kuştepe Mah. Mecidiyeköy Yolu Cad. Trump Tower No: 12 İç Kapı No: 470, Şişli / İstanbul</dd>
+      </div>
+    </dl>
+
+    <p class="not">
+      Kişisel verilerin nasıl işlendiği <a href={SITE.gizlilik}>gizlilik politikasında</a> anlatılır.
+      BilsemNova, Millî Eğitim Bakanlığı ya da BİLSEM ile bağlantılı değildir.
+    </p>
+  </section>
+</Temel>
+
+<style>
+  .kunye { display: grid; gap: 18px; justify-items: start; padding-block: clamp(40px, 7vw, 80px) 20px; max-width: 860px; margin-inline: max(16px, calc((100% - var(--genislik)) / 2)); }
+  .kirinti { font-size: 0.92rem; color: var(--metin-3); display: flex; gap: 8px; }
+  .kirinti a { color: var(--metin-2); }
+  .giris { color: var(--metin-2); font-size: 1.15rem; }
+  .kunye h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-top: 14px; }
+  dl { display: grid; gap: 12px; margin: 0; width: 100%; padding: 22px; border-radius: var(--r); background: rgba(18, 15, 58, 0.78); border: 1px solid var(--cizgi); }
+  dl div { display: grid; grid-template-columns: 200px 1fr; gap: 16px; }
+  dt { color: var(--metin-3); }
+  dd { margin: 0; color: var(--metin); overflow-wrap: anywhere; }
+  dd a { color: var(--metin); }
+  .not { color: var(--metin-3); font-size: 0.95rem; }
+  @media (max-width: 600px) { dl div { grid-template-columns: 1fr; gap: 2px; } }
+</style>
