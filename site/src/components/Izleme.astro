@@ -2,6 +2,8 @@
 // Çerez izni, Meta pikseli, "İndir" tıklaması (Lead) ve kampanya etiketlerinin mağazaya taşınması.
 // Eski tek sayfalık sitedeki davranışın aynısı; tek fark, kampanya bilgisi oturum boyunca saklanır,
 // böylece ziyaretçi başka sayfaya geçip oradan indirse de kaynak kaybolmaz.
+// Uygulamadan açılan ziyaret (?kaynak=uygulama; sekme boyunca hatırlanır): sayfayı çocuk da açmış olabilir.
+// O ziyarette çerez bandı gösterilmez ve Meta pikseli yüklenmez; daha önce onay verilmiş olsa bile.
 import { SITE } from '../data/site';
 ---
 <div id="cerez" class="cerez" role="dialog" aria-live="polite" aria-label="Çerez tercihi" hidden>
@@ -17,8 +19,22 @@ import { SITE } from '../data/site';
 
 <script is:inline define:vars={{ piksel: SITE.pikselKimligi }}>
   (function () {
+    var q = new URLSearchParams(location.search);
+    var uygulamadan = false;
+    if (q.get('kaynak') === 'uygulama') {
+      uygulamadan = true;
+      try { sessionStorage.setItem('bn_uygulama', '1'); } catch (e) {}
+      // İşareti adres çubuğundan sil: bağlantı paylaşılırsa alan kişide piksel kapalı kalmasın.
+      q.delete('kaynak');
+      var kalan = q.toString();
+      try { history.replaceState(history.state, '', location.pathname + (kalan ? '?' + kalan : '') + location.hash); } catch (e) {}
+    } else {
+      try { uygulamadan = sessionStorage.getItem('bn_uygulama') === '1'; } catch (e) {}
+    }
+    if (uygulamadan) document.documentElement.classList.add('uygulamadan');
+
     function pikselYukle() {
-      if (window.fbq) return;
+      if (uygulamadan || window.fbq) return;
       !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
       fbq('set', 'autoConfig', false, piksel); // Meta'nın otomatik düğme/sayfa verisi toplamasını kapat
       fbq('init', piksel);
@@ -27,7 +43,8 @@ import { SITE } from '../data/site';
     var bant = document.getElementById('cerez');
     var tercih = null;
     try { tercih = localStorage.getItem('bn_cerez'); } catch (e) {}
-    if (tercih === 'kabul') pikselYukle();
+    if (uygulamadan) { /* bant da piksel de yok */ }
+    else if (tercih === 'kabul') pikselYukle();
     else if (!tercih && bant) bant.hidden = false;
 
     function tercihKaydet(kabul) {
@@ -41,7 +58,7 @@ import { SITE } from '../data/site';
       if (!hedef) return;
       var secim = hedef.closest('[data-cerez]');
       if (secim) { tercihKaydet(secim.getAttribute('data-cerez') === 'kabul'); return; }
-      if (hedef.closest('[data-cerez-ac]')) { olay.preventDefault(); if (bant) bant.hidden = false; return; }
+      if (hedef.closest('[data-cerez-ac]')) { olay.preventDefault(); if (bant && !uygulamadan) bant.hidden = false; return; }
       // Mağaza düğmesi: onay verildiyse Lead bildir, bildirim gitsin diye kısa bekle
       var baglanti = hedef.closest('a[data-kaynak]');
       if (baglanti && window.fbq) {
@@ -54,7 +71,6 @@ import { SITE } from '../data/site';
 
     // Reklamdan gelen ziyaretçinin kaynağını mağaza bağlantılarına taşı (oturum boyunca).
     function sade(x) { return String(x || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40); }
-    var q = new URLSearchParams(location.search);
     var kampanya = null;
     if (q.get('utm_source')) {
       kampanya = { k: sade(q.get('utm_source')), t: sade(q.get('utm_medium')) || 'reklam', c: sade(q.get('utm_campaign')) || 'genel' };
@@ -85,4 +101,6 @@ import { SITE } from '../data/site';
   .cerez p { flex: 1 1 320px; color: var(--metin-2); font-size: 0.95rem; }
   .cerez-dugmeler { display: flex; gap: 10px; }
   .cerez .dugme { padding: 12px 18px; font-size: 0.98rem; }
+  /* Uygulamadan açılan ziyarette alt bilgideki "Çerez tercihleri" de gizli (bant hiç açılmaz). */
+  :global(.uygulamadan li:has(> [data-cerez-ac])) { display: none; }
 </style>
