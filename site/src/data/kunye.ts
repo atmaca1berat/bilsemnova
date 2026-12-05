@@ -3,8 +3,8 @@
 // veri sorumlusu bilgilerinden baştan yazar; künye ile yasal metinler böylece hep aynı kalır.
 // Köşeli parantezli değer = henüz doldurulmadı. O durumda yayın derlemesi (astro build) bilerek durur.
 export const KUNYE = {
-  ad: "[Veri sorumlusu adı/unvanı]",
-  adres: "[Adres]",
+  ad: "Berat Atmaca",
+  adres: "YILDIRIM BEYAZIT MAH. 14090 SK. GULBAHCEM SITESI A4 NO: 1/4 IÇ KAPI NO: 12 MERKEZ/OSMANİYE",
   eposta: "destek@bilsemnova.com",
   // Boşsa sayfada telefon satırı çıkmaz.
   telefon: "",
