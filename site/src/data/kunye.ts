@@ -7,5 +7,5 @@ export const KUNYE = {
   adres: "YILDIRIM BEYAZIT MAH. 14090 SK. GULBAHCEM SITESI A4 NO: 1/4 IÇ KAPI NO: 12 MERKEZ/OSMANİYE",
   eposta: "destek@bilsemnova.com",
   // Boşsa sayfada telefon satırı çıkmaz.
-  telefon: "",
+  telefon: "0553 206 57 56",
 };
