@@ -3254,6 +3254,21 @@
       "zaman": "2026-12-09T21:31:22+03:00"
     }
   },
+  "2026-12-10-hikaye-1": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1192039536532250",
+      "zaman": "2026-12-10T09:01:33+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "18181354468487029",
+      "medya_id": "18003590946110820",
+      "zaman": "2026-12-10T09:01:26+03:00"
+    }
+  },
   "kampanya-2026-11-30-hikaye": {
     "facebook": {
       "deneme": 1,
