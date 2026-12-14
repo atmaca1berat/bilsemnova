@@ -3439,16 +3439,17 @@
   },
   "2026-12-14-hikaye-1": {
     "facebook": {
-      "deneme": 1,
-      "durum": "tekrar",
-      "son_hata": "HTTP 500: An unexpected error has occurred. Please retry your request later. (kod 2, alt kod None)",
-      "zaman": "2026-12-14T09:01:37+03:00"
+      "deneme": 2,
+      "durum": "tamam",
+      "medya_id": "29318771084398245",
+      "zaman": "2026-12-14T09:16:49+03:00"
     },
     "instagram": {
-      "deneme": 1,
+      "deneme": 2,
       "durum": "tekrar",
-      "son_hata": "HTTP 500: An unknown error has occurred. (kod 1, alt kod None)",
-      "zaman": "2026-12-14T09:01:13+03:00"
+      "konteyner": "18182110471487029",
+      "son_hata": "HTTP 500: An unexpected error has occurred. Please retry your request later. (kod 2, alt kod None)",
+      "zaman": "2026-12-14T09:16:17+03:00"
     }
   },
   "kampanya-2026-11-30-hikaye": {
